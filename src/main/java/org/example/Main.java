@@ -14,7 +14,7 @@ public class Main {
             //to testgit merge
             System.out.println("printing i and j ");
             System.out.println("i = " + i);
-
+//my new commit
 
 
         }
